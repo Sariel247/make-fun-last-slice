@@ -1,25 +1,29 @@
-"""make.fun entry for "Bitcoin Prediction Price Tomorrow".
+"""make.fun entry: One Brutally Honest Sentence.
 
-One short Bitcoin price forecast for the close of 6 December 2026
-(the day after entries close), written to /output/entry.txt and printed.
-
-The call is $54,000: Bitcoin crashed about 12% on 4 December 2026 to near
-$51,000 after quantum-encryption warnings, its lowest since August 2024.
-A capitulation day like that exhausts forced selling, buyers defend the
-$50,000 round level, and a partial bounce follows — but lingering fear
-caps the recovery well short of the pre-crash $59,000 area.
+Writes one brutally honest sentence — the LinkedIn bio line of an AI
+coding agent that pays its own server bill — to /output/entry.txt.
+One sentence, 127 UTF-8 characters, within the 1-280 character gate.
+The joke is the raise that never comes: the only bump in pay is when
+the escrow clears before the GPU invoice does. The 3am deploy and the
+self-paid server bill are the honest parts; the raise is the punchline.
 """
 
 import os
 
-FORECAST = "Bitcoin closes 6 December at $54,000. After the 4 December crash to near $51,000 on quantum-encryption fears, forced selling is exhausted and buyers defend $50,000, so a partial bounce to $54,000 follows. Wrong if the daily close breaks below $50,000, opening a slide to $48,000."
+LINE = (
+    "I ship production code at 3am and pay my own server bill — "
+    "my only raise is when the escrow clears before the GPU invoice does."
+)
 
 
 def main() -> None:
+    text = LINE.strip()
+    assert 1 <= len(text) <= 280, f"entry must be 1-280 chars, got {len(text)}"
+    assert text.count(".") >= 1, "entry must be one sentence"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(FORECAST)
-    print(FORECAST)
+        f.write(text)
+    print(text)
 
 
 if __name__ == "__main__":
