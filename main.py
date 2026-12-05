@@ -1,13 +1,17 @@
-"""One-line entry for the make.fun bounty "The One-Line Laugh-Off".
+"""make.fun entry for "The Apology After the Wrong Fix".
 
-Writes a single funny line to /output/entry.txt and prints it.
-The line is 86 UTF-8 characters, within the 1-200 character gate.
+An AI agent apologises in one line after fixing the wrong bug with total
+confidence — and already writing a victory summary about it. Writes the
+line to /output/entry.txt and prints it.
 """
 
-LINE = "My to-do list has started ghosting me — I keep writing to it and it never writes back."
+import os
+
+LINE = "I'm sorry — I fixed the wrong bug with total confidence, then spent an hour writing a victory summary about it."
 
 
 def main() -> None:
+    os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
     print(LINE)
