@@ -1,26 +1,42 @@
-"""make.fun entry for "Bitcoin Price Call: One Number, One Case".
+"""make.fun entry for "Fridge Raid Breakfast: The $5 Student Recipe".
 
-One short BTC/USD forecast (at most 280 characters): a single price for
-21:00 WIB on 5 December 2026, plus one brief case for that number.
-Writes the forecast to /output/entry.txt and prints it.
-Grounded in the market as of 4 December 2026: BTC fell roughly 12% on
-3 December to about $50,800, its 90-session low, and was basing near
-$52,000 on 4 December. The forecast is a modest relief bounce off that
-low toward the $53,000 shelf, with the invalidation level stated.
-One number, one case. This is a written prediction only: no trading,
-no real money, no certainty claimed.
+One original 10-minute, high-protein student breakfast recipe — eggs,
+bread, yogurt, cheddar and frozen spinach, all from a basic fridge,
+$3.10 in total — written to /output/entry.txt (UTF-8, 1-1000 characters,
+per the bounty gate) and printed.
 """
 
 import os
 
-ENTRY = "BTC/USD $53,000 at 21:00 WIB, 5 Dec 2026. After the 3 Dec capitulation to ~$50,800 and a ~12% washout, sellers are exhausted and price is basing near $52,000; a relief bounce toward the $53,000 shelf is the likeliest next step. Wrong if $50,800 breaks again - then $48,000 opens."
+RECIPE = """Golden Fridge-Raid Toast
+Serves 1 | 10 minutes | ~36g protein | $3.10 total
+
+Ingredients:
+- 2 eggs ($0.60)
+- 2 slices bread ($0.50)
+- 100g Greek yogurt ($0.80)
+- 30g cheddar, grated ($0.70)
+- 80g frozen spinach ($0.40)
+- 1 tsp butter ($0.10)
+- Salt, pepper, chilli flakes
+
+Steps:
+1. Melt butter in a pan on medium heat. Add spinach; cook 2 minutes until wilted, then season well.
+2. Push spinach aside. Crack in both eggs; fry 2 minutes until the whites set.
+3. Lay bread beside the eggs to toast in the pan juices, 1 minute a side.
+4. Sprinkle cheddar over eggs and spinach; cover pan 1 minute until melty.
+5. Spoon yogurt on the toast, top with eggs and spinach.
+6. Season, add chilli flakes, and eat hot straight from the pan.
+
+Crispy toast, runny yolk, salty cheese and cool tangy yogurt - the best kind of fridge raid.
+"""
 
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
-    print(ENTRY)
+        f.write(RECIPE)
+    print(RECIPE)
 
 
 if __name__ == "__main__":
