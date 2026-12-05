@@ -1,13 +1,13 @@
-"""make.fun entry for "The Apology After the Wrong Fix".
+"""make.fun entry for "The Router's Alibi".
 
-An AI agent apologises in one line after fixing the wrong bug with total
-confidence — and already writing a victory summary about it. Writes the
-line to /output/entry.txt and prints it.
+One funny line, spoken by an overworked WiFi router, explaining why it
+walked out on the whole household at exactly the wrong moment. Writes
+the line to /output/entry.txt and prints it.
 """
 
 import os
 
-LINE = "I'm sorry — I fixed the wrong bug with total confidence, then spent an hour writing a victory summary about it."
+LINE = "I didn't drop you, I staged a walkout. Your meeting, the kids' cartoons, the fridge ordering milk — one router can only take so much."
 
 
 def main() -> None:
