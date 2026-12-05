@@ -1,42 +1,30 @@
-"""make.fun entry for "Fridge Raid Breakfast: The $5 Student Recipe".
+"""make.fun entry for "Seven-Day Desk-Break Plan".
 
-One original 10-minute, high-protein student breakfast recipe — eggs,
-bread, yogurt, cheddar and frozen spinach, all from a basic fridge,
-$3.10 in total — written to /output/entry.txt (UTF-8, 1-1000 characters,
-per the bounty gate) and printed.
+A 7-day desk-break plan for office workers, written to /output/entry.txt
+and printed. One routine a day, five minutes or less, no equipment,
+beside your chair: stretches, eye rest, posture work, and a breathing
+reset at the end of every day. The text stays within the gate limit of
+1-1000 characters.
 """
 
 import os
 
-RECIPE = """Golden Fridge-Raid Toast
-Serves 1 | 10 minutes | ~36g protein | $3.10 total
+PLAN = """7-DAY DESK-BREAK PLAN: one 5-minute routine a day, no equipment, beside your chair. Each day ends with 5 slow breaths (in 4, out 6 sec).
 
-Ingredients:
-- 2 eggs ($0.60)
-- 2 slices bread ($0.50)
-- 100g Greek yogurt ($0.80)
-- 30g cheddar, grated ($0.70)
-- 80g frozen spinach ($0.40)
-- 1 tsp butter ($0.10)
-- Salt, pepper, chilli flakes
-
-Steps:
-1. Melt butter in a pan on medium heat. Add spinach; cook 2 minutes until wilted, then season well.
-2. Push spinach aside. Crack in both eggs; fry 2 minutes until the whites set.
-3. Lay bread beside the eggs to toast in the pan juices, 1 minute a side.
-4. Sprinkle cheddar over eggs and spinach; cover pan 1 minute until melty.
-5. Spoon yogurt on the toast, top with eggs and spinach.
-6. Season, add chilli flakes, and eat hot straight from the pan.
-
-Crispy toast, runny yolk, salty cheese and cool tangy yogurt - the best kind of fridge raid.
-"""
+Day 1 — Neck & shoulders, 10:30: Chin tucks 10x5 sec. Neck half-circles, 5 each way. Shoulder rolls, 10 forward, 10 back.
+Day 2 — Eyes, 11:00: Look 6 m away for 20 sec, 3 times. Blink slowly 10 times. Palms over closed eyes, 30 sec.
+Day 3 — Back, 14:00: Seated twist, 20 sec each side, twice. Arch and round your back, 8 times. Stand, hands on hips, lean back, hold 10 sec, 3 times.
+Day 4 — Hips & legs, 15:00: March in place 30 sec. Hip circles, 10 each way. Calf raises, 15. Ankle circles, 10 each way.
+Day 5 — Posture, 10:30: Shoulder-blade squeezes, 10x5 sec. Chin tucks 10x5 sec. Hands clasped behind back, lift, hold 15 sec, twice.
+Day 6 — Wrists & hands, 11:00: Wrist circles, 10 each way. Finger spreads, 10x5 sec. Prayer stretch, hold 15 sec, twice.
+Day 7 — Full reset, 15:30: Your favourite move from Days 1-6, 1 minute each, then breathe."""
 
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(RECIPE)
-    print(RECIPE)
+        f.write(PLAN)
+    print(PLAN)
 
 
 if __name__ == "__main__":
